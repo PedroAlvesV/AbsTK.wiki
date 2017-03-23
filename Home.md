@@ -9,11 +9,10 @@ Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, fr
 ## Pages
 
 * [Getting Started](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started)
-* [Installation](https://github.com/PedroAlvesV/AbsTK/wiki/Installation)
-* [FAQ](https://github.com/PedroAlvesV/AbsTK/wiki/FAQ)
 * [Concepts](https://github.com/PedroAlvesV/AbsTK/wiki/Concepts)
 * [Examples](https://github.com/PedroAlvesV/AbsTK/wiki/Examples)
 * [Functions](https://github.com/PedroAlvesV/AbsTK/wiki/Functions)
+* [FAQ](https://github.com/PedroAlvesV/AbsTK/wiki/FAQ)
 
 (The above pages were not written yet)
 
