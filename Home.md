@@ -4,8 +4,7 @@ The Abstract ToolKit is a widget toolkit for GUI and text-mode applications. It 
 
 ## Welcome
 
-Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, from installation to producing an useful wizard-like UI.  
-If there's something you didn't find here, please, post an [issue](https://github.com/PedroAlvesV/AbsTK/issues) and it'll be answered as quickly as possible.
+Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, from installation to producing an useful wizard-like UI. If there's something you didn't find here, please, post an [issue](https://github.com/PedroAlvesV/AbsTK/issues) and it'll be answered as quickly as possible.
 
 ## Pages
 
