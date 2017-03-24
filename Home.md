@@ -9,12 +9,18 @@ Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, fr
 ## Pages
 
 * [Getting Started](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started)
+  * [Concepts](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#concepts)
+  * [Installation](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#installation)
+  * [Usage](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#usage)
+    * [First lines](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#first-lines)
+    * [Building a Screen](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen)
+    * [Building a Wizard](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-wizard)
 * [Examples](https://github.com/PedroAlvesV/AbsTK/wiki/Examples)
 * [Widgets Functions](https://github.com/PedroAlvesV/AbsTK/wiki/Widget-Functions)
-* [Callbacks] [https://github.com/PedroAlvesV/AbsTK/wiki/Callbacks](https://github.com/PedroAlvesV/AbsTK/wiki/Callbacks)
-* [Data] [https://github.com/PedroAlvesV/AbsTK/wiki/Data](https://github.com/PedroAlvesV/AbsTK/wiki/Data)
+* [Callbacks](https://github.com/PedroAlvesV/AbsTK/wiki/Callbacks)
+* [Data](https://github.com/PedroAlvesV/AbsTK/wiki/Data)
 * [FAQ](https://github.com/PedroAlvesV/AbsTK/wiki/FAQ)
 
-(The above pages were not written yet)
+(Some of the above pages were not written yet)
 
 There's a quick API reference available at [https://pedroalvesv.github.io/AbsTK/](https://pedroalvesv.github.io/AbsTK/).
