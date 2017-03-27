@@ -115,7 +115,7 @@ As example:
 local abstk = require 'abstk'
 abstk.set_mode(...)
 
-local wizard = abstk.new_wizard(wzr_title, wzr_width, wzr_height)
+local wizard = abstk.new_wizard("Registration Wizard", 800, 600)
 
 local scr1 = abstk.new_screen("Register")
 local scr2 = abstk.new_screen("Thanks")
