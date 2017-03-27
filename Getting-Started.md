@@ -57,17 +57,83 @@ scr:add_checkbox('news', "Send me newsletter")
 
 As you can see, the widgets functions are quite similar. To further explanation, see [https://github.com/PedroAlvesV/AbsTK/wiki/Widget-Functions](https://github.com/PedroAlvesV/AbsTK/wiki/Widget-Functions).
 
-If it's a single-Screen UI, in order to use it, `run()` must be called at after these lines. Usually it goes like:
+If it's a single-Screen UI, `run()` must be called after these lines. Usually it goes like:
 
 ```lua
 ...
+
 local data = scr:run()
 ```
 
 This function returns a table containing every widget data. To further explanation, see [https://github.com/PedroAlvesV/AbsTK/wiki/Data](https://github.com/PedroAlvesV/AbsTK/wiki/Data).
 
+So, the full example is:
+
+```lua
+local abstk = require 'abstk'
+abstk.set_mode(...)
+
+local scr = abstk.new_screen("Register Form")
+
+scr:add_label('label', "Fill the fields to register")
+scr:add_text_input('email', "E-mail")
+scr:add_text_input('user', "Username")
+scr:add_password('pswrd', "Password")
+scr:add_checkbox('news', "Send me newsletter")
+
+local data = scr:run()
+```
+
 ### Building a Wizard
 
-[Not written yet]
+To build a Wizard is basically building some Screens and put them into the Wizard.  
+So, it must create a Wizard, create Screens [(the whole process)](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen), add Screens to Wizard as pages and run the Wizard.
+
+Without the previous explained lines, it's just:
+
+```lua
+... -- first lines
+
+local wizard = abstk.new_wizard(wzr_title, wzr_width, wzr_height)
+
+local scr1 = abstk.new_screen(scr1_title)
+local scr2 = abstk.new_screen(scr2_title)
+
+... -- populating Screens
+
+wizard:add_page(pg1_id, scr1)
+wizard:add_page(pg2_id, scr2)
+
+local data = wizard:run()
+```
+
+As stated above the code, Wizard is created – passing as optional parameters a title, width size and height size –, Screens are created and added as pages – passing as parameters an `id` and the Screen object – and Wizard's `run()` method is called.
+
+As example:
+
+```lua
+local abstk = require 'abstk'
+abstk.set_mode(...)
+
+local wizard = abstk.new_wizard(wzr_title, wzr_width, wzr_height)
+
+local scr1 = abstk.new_screen("Register")
+local scr2 = abstk.new_screen("Thanks")
+
+scr1:add_label('label', "Fill the fields to register")
+scr1:add_text_input('email', "E-mail")
+scr1:add_text_input('user', "Username")
+scr1:add_password('pswrd', "Password")
+
+scr2:add_label('thanks', "Thank you for your registration.")
+scr2:add_checkbox('news', "Send me newsletter")
+
+wizard:add_page('rgstr', scr1)
+wizard:add_page('thks', scr2)
+
+local data = wizard:run()
+```
+
+`Wizard:run()`, much like `Screen:run()`, returns a table containing every widget data. However, it construct a table that storages all Screen data tables, using the page `id` as key. To further explanation, see [https://github.com/PedroAlvesV/AbsTK/wiki/Data](https://github.com/PedroAlvesV/AbsTK/wiki/Data).
 
 See more examples: [https://github.com/PedroAlvesV/AbsTK/wiki/Examples](https://github.com/PedroAlvesV/AbsTK/wiki/Examples).
