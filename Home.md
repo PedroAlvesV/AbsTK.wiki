@@ -15,10 +15,12 @@ Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, fr
     * [First lines](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#first-lines)
     * [Building a Screen](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen)
     * [Building a Wizard](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-wizard)
-* [Examples](https://github.com/PedroAlvesV/AbsTK/wiki/Examples)
 * [API Reference](https://pedroalvesv.github.io/AbsTK/)
+* [Examples](https://github.com/PedroAlvesV/AbsTK/wiki/Examples)
 * [Callbacks](https://github.com/PedroAlvesV/AbsTK/wiki/Callbacks)
 * [Data](https://github.com/PedroAlvesV/AbsTK/wiki/Data)
-* [FAQ](https://github.com/PedroAlvesV/AbsTK/wiki/FAQ)
+  * [Screen](https://github.com/PedroAlvesV/AbsTK/wiki/Data#screen)
+  * [Wizard](https://github.com/PedroAlvesV/AbsTK/wiki/Data#wizard)
+<!-- * [FAQ](https://github.com/PedroAlvesV/AbsTK/wiki/FAQ) -->
 
 (Some of the above pages may not have been written yet)
