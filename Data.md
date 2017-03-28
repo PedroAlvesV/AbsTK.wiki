@@ -96,4 +96,4 @@ Send me newsletter: *checked box*
 }
 ```
 
-**IMPORTANT**: As you can see, Wizard doesn't get only the widgets data but, also, arrange them to their pages data sub-table. This is not just a matter of organization but, also, because of the fact that widgets, on Wizards, can be homonymous. Since widgets are added directly to Screens, and manipulated inside them (as in `scr:set_value(...)`), this is not a problem.
+**IMPORTANT**: As you can see, Wizard doesn't get only the widgets data but, also, arrange them to their pages data sub-table. This is not just a matter of organization but, also, because of the fact that widgets, on Wizards, can be homonymous. Since widgets are added directly to Screens, and manipulated inside them (as in `scr:set_value(...)`), there's no conflict.
