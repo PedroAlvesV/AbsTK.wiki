@@ -50,7 +50,7 @@ scr:add_password('pswrd', "Password")
 scr:add_checkbox('news', "Send me newsletter")
 ```
 
-As you can see, the [widgets functions](https://github.com/PedroAlvesV/AbsTK/wiki/Widget-Functions) are quite similar.
+As you can see, the [widgets functions](https://pedroalvesv.github.io/AbsTK/modules/abstk.html) are quite similar.
 
 If it's a single-Screen UI, `run()` must be called after these lines. Usually it goes like:
 
@@ -82,7 +82,7 @@ local data = scr:run()
 ## Building a Wizard
 
 To build a Wizard is basically building some Screens and put them into the Wizard.  
-So, it must create the Wizard, [build Screens] (https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen), add Screens to Wizard as pages and run the Wizard.
+So, it must create the Wizard, [build Screens](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen), add Screens to Wizard as pages and run the Wizard.
 
 Without the previous explained lines, it's just:
 
