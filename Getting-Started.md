@@ -8,15 +8,15 @@
 
 You can check API at [https://pedroalvesv.github.io/AbsTK/](https://pedroalvesv.github.io/AbsTK/).
 
-# Installation
+# Usage
+
+## Installation
 
 The easiest way to install AbsTK is through [LuaRocks](https://github.com/luarocks/luarocks):
 
 ```
 $ luarocks install abstk
 ```
-
-# Usage
 
 ## First lines
 
@@ -55,7 +55,7 @@ As you can see, the [widgets functions](https://github.com/PedroAlvesV/AbsTK/wik
 If it's a single-Screen UI, `run()` must be called after these lines. Usually it goes like:
 
 ```lua
-...
+... -- first lines + Screen construction
 
 local data = scr:run()
 ```
@@ -130,5 +130,3 @@ local data = wizard:run()
 ```
 
 `Wizard:run()`, much like `Screen:run()`, returns a table containing every widget [data](https://github.com/PedroAlvesV/AbsTK/wiki/Data). However, it construct a table that storages all Screen data tables, using the page `id` as key.
-
-See more examples: [https://github.com/PedroAlvesV/AbsTK/wiki/Examples](https://github.com/PedroAlvesV/AbsTK/wiki/Examples).
