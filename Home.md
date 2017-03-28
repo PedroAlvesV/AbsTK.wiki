@@ -21,4 +21,4 @@ Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, fr
 * [Data](https://github.com/PedroAlvesV/AbsTK/wiki/Data)
 * [FAQ](https://github.com/PedroAlvesV/AbsTK/wiki/FAQ)
 
-(Some of the above pages were not written yet)
+(Some of the above pages may not have been written yet)
