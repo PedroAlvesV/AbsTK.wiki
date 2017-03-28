@@ -10,8 +10,8 @@ Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, fr
 
 * [Getting Started](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started)
   * [Concepts](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#concepts)
-  * [Installation](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#installation)
   * [Usage](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#usage)
+	 * [Installation](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#installation)
     * [First lines](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#first-lines)
     * [Building a Screen](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen)
     * [Building a Wizard](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-wizard)
