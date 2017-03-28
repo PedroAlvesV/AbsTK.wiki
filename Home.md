@@ -16,11 +16,9 @@ Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, fr
     * [Building a Screen](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen)
     * [Building a Wizard](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-wizard)
 * [Examples](https://github.com/PedroAlvesV/AbsTK/wiki/Examples)
-* [Widgets Functions](https://github.com/PedroAlvesV/AbsTK/wiki/Widget-Functions)
+* [API](https://pedroalvesv.github.io/AbsTK/)
 * [Callbacks](https://github.com/PedroAlvesV/AbsTK/wiki/Callbacks)
 * [Data](https://github.com/PedroAlvesV/AbsTK/wiki/Data)
 * [FAQ](https://github.com/PedroAlvesV/AbsTK/wiki/FAQ)
 
 (Some of the above pages were not written yet)
-
-There's a quick API reference available at [https://pedroalvesv.github.io/AbsTK/](https://pedroalvesv.github.io/AbsTK/).
