@@ -1,4 +1,4 @@
-AbsTK UI data is stored, sorted and returned, as table, at the end of `run()` function, on both Screen and Wizard. Data tables store widgets data as `key/value` pairs, where `key` is the widget `ìd` and `value` vary depending on the widget type. For instance, the `value` of a text input is the string inside the field.
+AbsTK UI data is stored, sorted and returned, as table, at the end of `run()` function, on both Screen and Wizard. Data tables store widgets data as `key/value` pairs, where `key` is the widget `id` and `value` vary depending on the widget type. For instance, the `value` of a text input is the string inside the field.
 
 ## Screen
 
