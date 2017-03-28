@@ -25,7 +25,7 @@ Considering user input being:
 E-mail: admin@example.com
 Username: admin
 Password: admin123
-Send me newsletter: *check*
+Send me newsletter: *checked box*
 ```
 
 `data` is like:
@@ -76,7 +76,7 @@ Username: admin
 Password: admin123
 
 (On the second page)
-Send me newsletter: *check*
+Send me newsletter: *checked box*
 ```
 
 `data` is like:
@@ -88,8 +88,8 @@ Send me newsletter: *check*
 		email = "admin@example.com",
 		user = "admin",
 		pswrd = "admin123",
-   },
-   thanks_page = {
+	},
+	thanks_page = {
 		thanks = "Thank you for your registration.",
 		news = true,
 	}
