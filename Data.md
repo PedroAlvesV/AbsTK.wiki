@@ -1,4 +1,4 @@
-AbsTK UI data is stored, sorted and returned, as table, at the end of `run()` function, on both Screen and Wizard. Data tables store widgets data as `key/value` pairs, where `key` is the widget `id` and `value` vary depending on the widget type. For instance, the `value` of a text input is the string inside the field.
+<p align="justify">AbsTK UI data is stored, sorted and returned, as table, at the end of <code>run()</code> function, on both Screen and Wizard. Data tables store widgets data as <code>key/value</code> pairs, where <code>key</code> is the widget <code>id</code> and <code>value</code> vary depending on the widget type. For instance, the <code>value</code> of a text input is the string inside the field.</p>
 
 ## Screen
 
@@ -96,4 +96,4 @@ Send me newsletter: *checked box*
 }
 ```
 
-**IMPORTANT**: As you can see, Wizard doesn't get only the widgets data but, also, arrange them to their pages data sub-table. This is not just a matter of organization but, also, because of the fact that widgets, on Wizards, can be homonymous. Since widgets are added directly to Screens, and manipulated inside them (as in `scr:set_value(...)`), there's no conflict.
+<p align="justify">**IMPORTANT**: As you can see, Wizard doesn't get only the widgets data but, also, arrange them to their pages data sub-table. This is not just a matter of organization but, also, because of the fact that widgets, on Wizards, can be homonymous. Since widgets are added directly to Screens, and manipulated inside them (as in <code>scr:set_value(...)</code>), there's no conflict.</p>
