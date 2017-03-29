@@ -1,10 +1,8 @@
 ***
 #### Big README Comparison
-![Big README Comparison](https://github.com/PedroAlvesV/AbsTK/raw/master/src/images/comparison.png)
-
+[![Big README Comparison](https://github.com/PedroAlvesV/AbsTK/raw/master/src/images/comparison.png)](https://github.com/PedroAlvesV/AbsTK/blob/master/src/big_image_source.lua)
 ```lua
 local abstk = require 'abstk'
-abstk.set_mode(...)
 
 local scr = abstk.new_screen("Software Selection")
 
@@ -39,7 +37,7 @@ scr:run()
 ```
 ***
 #### Screen README Comparison
-![Screen README Comparison](https://github.com/PedroAlvesV/AbsTK/raw/master/src/images/examples/example1.png)
+[![Screen README Comparison](https://github.com/PedroAlvesV/AbsTK/raw/master/src/images/examples/example1.png)](https://github.com/PedroAlvesV/AbsTK/blob/master/src/example1.lua)
 ```lua
 local abstk = require 'abstk'
 local scr = abstk.new_screen("My First AbsTK UI")
@@ -51,7 +49,7 @@ scr:run()
 ```
 ***
 #### Wizard README Comparison
-![Wizard README Comparison](https://github.com/PedroAlvesV/AbsTK/raw/master/src/images/examples/example2.gif)
+[![Wizard README Comparison](https://github.com/PedroAlvesV/AbsTK/raw/master/src/images/examples/example2.gif)](https://github.com/PedroAlvesV/AbsTK/blob/master/src/example2.lua)
 ```lua
 local abstk = require 'abstk'
 local wizard = abstk.new_wizard("My First AbsTK Wizard")
