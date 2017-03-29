@@ -1,6 +1,11 @@
-* [[Big README Comparison]]
-* [[Big README Comparison]]
-* [[Big README Comparison]]
+* [Big README Comparison](#big-readme-comparison)
+* [Screen README Comparison](#screen-readme-comparison)
+* [Wizard README Comparison](#wizard-readme-comparison)
+* [Buttons Test](#buttons-test)
+* [Images Test](#images-test)
+* [Text Input Test](#text-input-test)
+* [Lists Test](#lists-test)
+* [Complete Test](#complete-test)
 
 ***
 #### Big README Comparison
