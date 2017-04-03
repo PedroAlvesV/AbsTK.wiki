@@ -7,7 +7,7 @@ Its parameters are:
 - `data`, _the_ [[data]] table
 - `screen`, the screen in which the `exit_callback()` was triggered
 
-*`exit` is `"QUIT"` for both 'Cancel' and 'X' buttons on AbsGtk and to 'Ctrl+Q' command on AbsCurses.
+*`exit` is `"QUIT"` for both 'Cancel' and 'X' buttons on AbsGtk and for 'Ctrl+Q' command on AbsCurses.
 
 For example:
 ```lua
