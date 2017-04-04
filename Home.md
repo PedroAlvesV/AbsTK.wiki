@@ -18,6 +18,8 @@ Welcome to AbsTK documentation. Here we aim to explain every aspect of AbsTK, fr
 * [API Reference](https://pedroalvesv.github.io/AbsTK/)
 * [[Examples]]
 * [[Callbacks]]
+  * [Widgets Callbacks](https://github.com/PedroAlvesV/AbsTK/wiki/Callbacks#widgets-callbacks)
+  * [Exit Callback](https://github.com/PedroAlvesV/AbsTK/wiki/Callbacks#exit-callback)
 * [[Data]]
   * [Screen](https://github.com/PedroAlvesV/AbsTK/wiki/Data#screen)
   * [Wizard](https://github.com/PedroAlvesV/AbsTK/wiki/Data#wizard)
