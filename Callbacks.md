@@ -1,6 +1,6 @@
 ## Widgets Callbacks
 
-<p align="justify">Most widgets (all interactive widgets) construction funcions last parameter is <code>callback</code>. This parameter expects a function that will be invoked when the user interacts with the widget. If a button has a callback function, when clicked, that button will trigger the callback.</p>
+<p align="justify">Most widgets (all interactive widgets) construction funcions last parameter* is <code>callback</code>. This parameter expects a function that will be invoked when the user interacts with the widget. If a button has a callback function, when clicked, that button will trigger the callback.</p>
 
 For example:
 ```lua
@@ -39,6 +39,8 @@ Callback parameters are provided by AbsTK. They may very from widget to widget, 
 |    CheckBox    |      id, label      |
 |    CheckList   |   id, index, label  |
 |    Selector    |   id, index, label  |
+
+\*Notice that ButtonBoxes construction function last parameter expects an array containing callbacks functions to be referred to its Buttons.
 
 ## Exit Callback
 
