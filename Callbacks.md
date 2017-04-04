@@ -1,3 +1,45 @@
+## Widgets Callbacks
+
+<p align="justify">Most widgets (all interactive widgets) construction funcions last parameter is <code>callback</code>. This parameter expects a function that will be invoked when the user interacts with the widget. If a button has a callback function, when clicked, that button will trigger the callback.</p>
+
+For example:
+```lua
+local callback = function(id, label)
+   print("This is crazy!")
+end
+scr:add_button('button', "call me maybe", "Call it!", callback)
+```
+
+On the example above, everytime the button is clicked, it prints "This is crazy!". Notice that this callback function receives caller `id` and `label` as parameters. With it, it's possible to make some more interesting things.
+
+For example:
+```lua
+local callback = function(id, label)
+   print([[
+      Hey, I just met you\n
+      And this is crazy!\n
+      But here's my number\n
+      So ]] .. label
+   )
+end
+scr:add_button('button', "call me maybe", "Call it!", callback)
+```
+
+Now it prints a [Carly Rae Jepsen hit](https://www.youtube.com/watch?v=fWNaR-rxAic) chorus.
+
+Callback parameters are provided by AbsTK. They may very from widget to widget, but follows basically "`id`, \[`index`,\] `value`".
+
+|     Widgets    | Callback Parameters |
+|:--------------:|:-------------------:|
+|     Button     |      id, label      |
+| ButtonBox Item |   id, index, label  |
+|    ComboBox    |   id, index, label  |
+|   Text Input   |       id, text      |
+| Password Input |       id, text      |
+|    CheckBox    |      id, label      |
+|    CheckList   |   id, index, label  |
+|    Selector    |   id, index, label  |
+
 ## Exit Callback
 
 <p align="justify">AbsTK was initially built to construct Wizards. Since a Wizard may hold a lot of [[data]] and take a considerably long time to be complete by the end-user, it's a good pratice having a confirmation dialog to prevent it to close or submitting [[data]] accidentally. AbsTK has default confirmation dialogs to closing and submitting buttons on Wizards. To Screens, however, this is not an encouragable behaviour, because of it's extension; it would be awful always having to confirm when exitting a short single-screen UI.</p>
@@ -27,14 +69,14 @@ On the above situation, the UI doesn't care about the [[data]], it's just confir
 
 For example:
 ```lua
-local cb = function(exit, data, screen)
+local exit_callback = function(exit, data, screen)
    local answer
    if exit == "DONE" then
       if data.page2.password_input == "" then
-        screen:show_message_box("Must fill password field.", 'OK')
-        return false
+         screen:show_message_box("Must fill password field.", 'OK')
+         return false
       else
-        answer = screen:show_message_box("Ready to go?", 'YES_NO')
+         answer = screen:show_message_box("Ready to go?", 'YES_NO')
       end
    else -- it means 'exit' is "QUIT"
       answer = screen:show_message_box("Are you sure?", 'YES_NO')
