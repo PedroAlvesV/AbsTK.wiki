@@ -16,9 +16,9 @@ For example:
 ```lua
 local callback = function(id, label)
    print([[
-      Hey, I just met you\n
-      And this is crazy!\n
-      But here's my number\n
+      Hey, I just met you
+      And this is crazy!
+      But here's my number
       So ]] .. label
    )
 end
