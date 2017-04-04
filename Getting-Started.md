@@ -1,4 +1,4 @@
-# Concepts
+## Concepts
 
 <p align="justify">AbsTK goal is producing wizard-like applications that can run with and without a desktop environment (DE). It's worth it for machines that doesn't have any DE installed, but, also, for instance, installers in which you may prefer a light-weight text-mode (curses) interface, instead of using GUI.</p>
 <p align="justify">Although the toolkit focus is on building Wizards, individual Screens can also be produced. Actually, building Screens is the main part of building a Wizard. Wizards are no much more than a group of ordered Screens.</p>
@@ -7,9 +7,9 @@
 
 You can check API reference at [https://pedroalvesv.github.io/AbsTK/](https://pedroalvesv.github.io/AbsTK/).
 
-# Usage
+## Usage
 
-## Installation
+### Installation
 
 The easiest way to install AbsTK is through [LuaRocks](https://github.com/luarocks/luarocks):
 
@@ -17,7 +17,7 @@ The easiest way to install AbsTK is through [LuaRocks](https://github.com/luaroc
 $ luarocks install abstk
 ```
 
-## First lines
+### First lines
 
 There are two lines that you will put on the top of most of your codes that use AbsTK:
 
@@ -35,7 +35,7 @@ $ lua minimalist-test.lua curses
 <p align="justify">All it accepts is "<code>curses</code>" and "<code>gtk</code>", because it's not the kind of thing that should be on the final version of your code. When nothing is passed, the toolkit decides which one to use based on <code>os.getenv("DISPLAY")</code> returning value. If it returns something, the OS runs in a GUI, so AbsTK runs in GUI as well. Otherwise, it runs in text-mode.</p>
 
 
-## Building a Screen
+### Building a Screen
 
 Screens construction is the core of AbsTK. Building both, Screen and Wizard, require Screens construction. Besides the first lines described on the previous section, it must create the Screen and populate it, like:
 
@@ -78,7 +78,7 @@ scr:add_checkbox('news', "Send me newsletter")
 local data = scr:run()
 ```
 
-## Building a Wizard
+### Building a Wizard
 
 To build a Wizard is basically to build a few Screens and put them into the Wizard.  
 So, it must create the Wizard, [build Screens](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen), add Screens to Wizard as pages and run the Wizard.
