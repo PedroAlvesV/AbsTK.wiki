@@ -25,7 +25,7 @@ end
 scr:add_button('button', "call me maybe", "Call it!", callback)
 ```
 
-Now it prints a [Carly Rae Jepsen hit](https://www.youtube.com/watch?v=fWNaR-rxAic) chorus.
+Now it prints a [Carly Rae Jepsen hit](https://www.youtube.com/watch?v=fWNaR-rxAic) chorus when clicked.
 
 Callback parameters are provided by AbsTK. They may very from widget to widget, but follows basically "`id`, \[`index`,\] `value`".
 
