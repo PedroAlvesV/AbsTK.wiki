@@ -1,6 +1,6 @@
 ## Widgets Callbacks
 
-<p align="justify">Most widgets (all interactive widgets) construction funcions last parameter* is <code>callback</code>. This parameter expects a function that will be invoked when the user interacts with the widget. If a button has a callback function, when clicked, that button will trigger the callback.</p>
+<p align="justify">The last parameter of most widgets' (all interactive widgets) construction function* is <code>callback</code>. This parameter expects a function that will be invoked when the user interacts with the widget. If a button has a callback function, when clicked, that button will trigger the callback.</p>
 
 For example:
 ```lua
@@ -10,7 +10,7 @@ end
 scr:add_button('button', "call me maybe", "Call it!", callback)
 ```
 
-On the example above, everytime the button is clicked, it prints "This is crazy!". Notice that this callback function receives caller `id` and `label` as parameters. With it, it's possible to make some more interesting things.
+On the example above, every time the button is clicked, it prints "This is crazy!". Notice that this callback function receives caller `id` and `label` as parameters. With it, it's possible to make some more interesting things.
 
 For example:
 ```lua
@@ -27,7 +27,7 @@ scr:add_button('button', "call me maybe", "Call it!", callback)
 
 Now it prints a [Carly Rae Jepsen hit](https://www.youtube.com/watch?v=fWNaR-rxAic) chorus when clicked.
 
-Callback parameters are provided by AbsTK. They may very from widget to widget, but follows basically "`id`, \[`index`,\] `value`".
+Callback parameters are provided by AbsTK. They may vary from widget to widget, but follow the convention of "`id`, \[`index`,\] `value`".
 
 |     Widgets    | Callback Parameters |
 |:--------------:|:-------------------:|
@@ -40,11 +40,11 @@ Callback parameters are provided by AbsTK. They may very from widget to widget, 
 |    CheckList   |   id, index, label  |
 |    Selector    |   id, index, label  |
 
-\*Notice that ButtonBoxes construction function last parameter expects an array containing callbacks functions to be referred to its Buttons.
+\*Note that the last parameter of the ButtonBox construction function expects an array containing callbacks functions to be referred to its Buttons.
 
 ## Exit Callback
 
-<p align="justify">AbsTK was initially built to construct Wizards. Since a Wizard may hold a lot of [[data]] and take a considerably long time to be complete by the end-user, it's a good pratice having a confirmation dialog to prevent it to close or submitting [[data]] accidentally. AbsTK has default confirmation dialogs to closing and submitting buttons on Wizards. To Screens, however, this is not an encouragable behaviour, because of it's extension; it would be awful always having to confirm when exitting a short single-screen UI.</p>
+<p align="justify">AbsTK was initially built to construct Wizards. Since a Wizard may hold a lot of [[data]] and take a considerably long time to be completed by the end-user, it's good practice having a confirmation dialog to prevent it from closing or submitting [[data]] accidentally. AbsTK has default confirmation dialogs for closing and submitting buttons on Wizards. For Screens, however, this is not an recommended behaviour, because of it's extension; it would be awful always having to confirm when exiting a short single-screen UI.</p>
 
 Its parameters are:
 - `exit`, a string representing the exit signal origin (`"QUIT"`* or `"DONE"`)
@@ -67,7 +67,7 @@ local exit_callback = function(exit, data, screen)
 end
 ```
 
-On the above situation, the UI doesn't care about the [[data]], it's just confirming the exitting action. But it _is_ possible to blocking [[data]] submitting if some requisite doesn't match.
+On the above situation, the UI doesn't care about the [[data]], it's just confirming the exiting action. But it _is_ possible to block [[data]] submitting if some requisite doesn't match.
 
 For example:
 ```lua
@@ -88,4 +88,4 @@ end
 ```
 * `password_input` is a password input field widget
 
-Now, if the password field is empty, "Done" button will throw a more alert-like dialog that doesn't allow submitting [[data]]; it gives you an "OK" button that closes the dialog and get you back to the main window. Otherwise, it is pretty much like the previous example.
+Now, if the password field is empty, the "Done" button will throw a more alert-like dialog that doesn't allow submitting [[data]]; it gives the user an "OK" button that closes the dialog and returns to the main window. Otherwise, it is pretty much like the previous example.
