@@ -26,7 +26,7 @@ local abstk = require 'abstk'
 abstk.set_mode(...)
 ```
 
-<p align="justify">The first one is pretty obvious, it's just the usual lib requirement. The second one is optional, but you'll probably want to use it to manually set which mode the UI will run in, to test how it looks. This line gets the args passed when running the application. Like:</p>
+<p align="justify">The first one is pretty obvious, it's just the usual library requirement. The second one is optional, but you'll probably want to use it to manually set which mode the UI will run in, to test how it looks. This line gets the args passed when running the application. Like:</p>
 
 ```
 $ lua minimalist-test.lua curses
@@ -80,7 +80,7 @@ local data = scr:run()
 
 ### Building a Wizard
 
-To build a Wizard is basically to build a few Screens and put them into the Wizard.  
+To build a Wizard is basically to build a few Screens and put them into the Wizard. 
 So, it must create the Wizard, [build Screens](https://github.com/PedroAlvesV/AbsTK/wiki/Getting-Started#building-a-screen), add Screens to Wizard as pages and run the Wizard.
 
 Without the previous explained lines, it's just:
