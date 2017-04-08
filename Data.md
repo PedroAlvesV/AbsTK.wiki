@@ -1,8 +1,8 @@
-<p align="justify">AbsTK UI data is stored, sorted and returned, as table, at the end of <code>run()</code> function, on both Screen and Wizard. Data tables store widgets data as <code>key/value</code> pairs, where <code>key</code> is the widget <code>id</code> and <code>value</code> vary depending on the widget type. For instance, the <code>value</code> of a text input is the string inside the field.</p>
+<p align="justify">AbsTK UI data is stored, sorted and returned as a table, by the <code>run()</code> function, for both Screens and Wizards. Data tables store widget data as <code>key/value</code> pairs, where <code>key</code> is the widget <code>id</code> and <code>value</code> varies depending on the widget type. For instance, the <code>value</code> of a text input is the string inside the field.</p>
 
 ## Screen
 
-To this example:
+In this example:
 
 ```lua
 local abstk = require 'abstk'
@@ -42,7 +42,7 @@ Send me newsletter: *checked box*
 
 ## Wizard
 
-To this example:
+In this example:
 
 ```lua
 local abstk = require 'abstk'
@@ -96,4 +96,4 @@ Send me newsletter: *checked box*
 }
 ```
 
-<p align="justify"><b>IMPORTANT</b>: As you can see, Wizard doesn't get only the widgets data but, also, arrange them to their pages data sub-table. This is not just a matter of organization but, also, because of the fact that widgets, on Wizards, can be homonymous. Since widgets are added directly to Screens, and manipulated inside them (as in <code>scr:set_value(...)</code>), there's no conflict.</p>
+<p align="justify"><b>IMPORTANT</b>: As you can see, a Wizard doesn't only return the widgets' data, but also arranges them according to their page's data sub-table. This is not just a matter of organization, but also because of the fact that widgets, on Wizards, can be homonymous. Since widgets are added directly to Screens, and manipulated inside them (as in <code>scr:set_value(...)</code>), there's no conflict.</p>
