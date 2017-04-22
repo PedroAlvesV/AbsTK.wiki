@@ -23,7 +23,7 @@ scr:create_selector('installation_type', "Installation type:",
       "Default",
       "Full",
       "Custom",
-   }
+   }, 3
 )
 
 local software_list = {

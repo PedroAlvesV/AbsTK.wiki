@@ -5,7 +5,7 @@
 For example:
 ```lua
 local callback = function(id, label)
-  print("This is crazy!")
+   print("This is crazy!")
 end
 scr:add_button('button', "call me maybe", "Call it!", callback)
 ```
@@ -15,12 +15,12 @@ On the example above, every time the button is clicked, it prints "This is crazy
 For example:
 ```lua
 local callback = function(id, label)
-  print([[
-  Hey, I just met you
-  And this is crazy!
-  But here's my number
-  So ]] .. label
-  )
+   print([[
+      Hey, I just met you
+      And this is crazy!
+      But here's my number
+      So ]] .. label
+   )
 end
 scr:add_button('button', "call me maybe", "Call it!", callback)
 ```
@@ -56,14 +56,14 @@ Its parameters are:
 For example:
 ```lua
 local exit_callback = function(exit, data, screen)
-  local question
-  if exit == "DONE" then
-  question = "You are ready to go, then?"
-  else -- it means 'exit' is "QUIT"
-  question = "Are you really really really sure?"
-  end
-  local answer = screen:show_message_box(question, 'YES_NO')
-  return answer == "YES"
+   local question
+   if exit == "DONE" then
+      question = "You are ready to go, then?"
+   else -- it means 'exit' is "QUIT"
+      question = "Are you really really really sure?"
+   end
+   local answer = screen:show_message_box(question, 'YES_NO')
+   return answer == "YES"
 end
 ```
 
@@ -72,18 +72,18 @@ On the above situation, the UI doesn't care about the [[data]], it's just confir
 For example:
 ```lua
 local exit_callback = function(exit, data, screen)
-  local answer
-  if exit == "DONE" then
-  if data.page2.password_input == "" then
-  screen:show_message_box("Must fill password field.", 'OK')
-  return false
-  else
-  answer = screen:show_message_box("Ready to go?", 'YES_NO')
-  end
-  else -- it means 'exit' is "QUIT"
-  answer = screen:show_message_box("Are you sure?", 'YES_NO')
-  end
-  return answer == "YES"
+   local answer
+   if exit == "DONE" then
+      if data.page2.password_input == "" then
+         screen:show_message_box("Must fill password field.", 'OK')
+         return false
+      else
+         answer = screen:show_message_box("Ready to go?", 'YES_NO')
+      end
+   else -- it means 'exit' is "QUIT"
+      answer = screen:show_message_box("Are you sure?", 'YES_NO')
+   end
+   return answer == "YES"
 end
 ```
 * `password_input` is a password input field widget
